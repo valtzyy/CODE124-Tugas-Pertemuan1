@@ -19,6 +19,7 @@ function hitungKalkulator(angka1, operator, angka2) {
       }
       break  
     default:
+      return "Error: Operator tidak valid!"
       break;
   }
 }
