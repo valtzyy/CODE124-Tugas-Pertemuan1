@@ -1,7 +1,17 @@
-
 function hitungKalkulator(angka1, operator, angka2) {
   let hasil;
-// code here
+  if (operator == "+") {
+    hasil = angka1 + angka2;
+  } else if (operator == "-") {
+    hasil = angka1 - angka2;
+  } else if (operator == "*") {
+    hasil = angka1 * angka2;
+  } else if (operator == "/" && angka2 == 0) {
+    hasil = "Error: Tidak bisa membagi dengan angka 0!";
+  } else if (operator == "/") {
+    hasil = angka1 / angka2;
+  }
+  return hasil;
 }
 
 console.log("=== Demo Kalkulator Backend ===");
