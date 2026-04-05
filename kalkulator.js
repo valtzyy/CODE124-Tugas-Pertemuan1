@@ -1,7 +1,27 @@
 
-function hitungKalkulator(angka1, operator, angka2) {
+function hitungKalkulator(angka1, operator, angka2) {  
   let hasil;
-// code here
+  switch (operator) {
+    case "+":
+      return `Hasil dari ${angka1} + ${angka2} adalah ${angka1 + angka2}`
+      break
+    case "-":
+      return `Hasil dari ${angka1} - ${angka2} adalah ${angka1 - angka2}`
+      break
+    case "*":
+      return `Hasil dari ${angka1} * ${angka2} adalah ${angka1 * angka2}`
+      break;
+      case "/":
+      if (angka2 == 0) {
+        return "Error: Tidak bisa membagi dengan angka 0!"
+      } else {
+        return `Hasil dari ${angka1} / ${angka2} adalah ${angka1 / angka2}`
+      }
+      break  
+    default:
+      return "Error: Operator tidak valid!"
+      break;
+  }
 }
 
 console.log("=== Demo Kalkulator Backend ===");
