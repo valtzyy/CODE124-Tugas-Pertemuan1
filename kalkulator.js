@@ -1,8 +1,25 @@
 
 function hitungKalkulator(angka1, operator, angka2) {
   let hasil;
-// code here
+    if(operator == "+") {
+        hasil = angka1 + angka2;
+
+    } else if(operator == "-") {
+        hasil = angka1 - angka2;
+    } else if(operator == "*"){
+        hasil = angka1 * angka2;
+    } else if(operator == "/"){
+        if(angka2 == 0) {
+            return "Error: Tidak bisa membagi dengan angka 0!";
+        }
+        hasil =  angka1 / angka2;
+    }  else {
+        return "Operator tidak valid";
+    }
+    return `Hasil dari ${angka1} ${operator} ${angka2} adalah ${hasil}`;
 }
+
+
 
 console.log("=== Demo Kalkulator Backend ===");
 
