@@ -1,16 +1,33 @@
-
-function hitungKalkulator(angka1, operator, angka2) {
+function kalkulator(a, op, b) {
   let hasil;
-// code here
+
+  switch(op) {
+    case "+":
+      hasil = a + b;
+      break;
+    case "-":
+      hasil = a - b;
+      break;
+    case "*":
+      hasil = a * b;
+      break;
+    case "/":
+      if (b === 0) {
+        return "Error: Tidak bisa membagi dengan angka 0!";
+      }
+      hasil = a / b;
+      break;
+    default:
+      return "Operator tidak valid!";
+  }
+
+  return hasil;
 }
 
 console.log("=== Demo Kalkulator Backend ===");
 
-// Memanggil fungsi dengan berbagai operator
-console.log(hitungKalkulator(10, "+", 5)); // Output: Hasil dari 10 + 5 adalah 15
-console.log(hitungKalkulator(20, "-", 8)); // Output: Hasil dari 20 - 8 adalah 12
-console.log(hitungKalkulator(4, "*", 6)); // Output: Hasil dari 4 * 6 adalah 24
-console.log(hitungKalkulator(15, "/", 3)); // Output: Hasil dari 15 / 3 adalah 5
-
-// Menguji error handling (pembagian dengan nol)
-console.log(hitungKalkulator(10, "/", 0)); // Output: Error: Tidak bisa membagi dengan angka 0!
+console.log(kalkulator(10, "+", 5)); 
+console.log(kalkulator(20, "-", 8)); 
+console.log(kalkulator(4, "*", 6)); 
+console.log(kalkulator(15, "/", 3)); 
+console.log(kalkulator(10, "/", 0)); 
