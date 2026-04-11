@@ -1,9 +1,21 @@
 
 function hitungKalkulator(angka1, operator, angka2) {
   let hasil;
-// code here
+// hehe maaf telat kak
+if (operator === "/" && angka2 === 0) {
+    return "Error: Tidak bisa membagi dengan angka 0!";
+  }
+if (operator === "+") {
+    hasil = angka1 + angka2;
+} else if (operator === "-") {
+    hasil = angka1 - angka2;
+} else if (operator === "*") {
+    hasil = angka1 * angka2;
+} else if (operator === "/") {
+    hasil = angka1 / angka2;
+} 
+ return `Hasil dari ${angka1} ${operator} ${angka2} adalah ${hasil}`;
 }
-
 console.log("=== Demo Kalkulator Backend ===");
 
 // Memanggil fungsi dengan berbagai operator
